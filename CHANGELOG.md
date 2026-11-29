@@ -1,8 +1,10 @@
 # Changelog
 
-## Unreleased — 0.1.1
+## 0.1.1 — 2026-11-28
 
-- Give the npm package a focused README with a working Node.js example, security defaults, and verified compatibility. Runtime code and API are unchanged.
+- Publish a focused npm package README with a working Node.js example, security defaults, and verified compatibility.
+- Rewrite the repository README with a demo, integration guide, configuration, security defaults, and operational notes.
+- Keep runtime behavior and the public API unchanged.
 
 ## 0.1.0 — 2026-11-27
 
